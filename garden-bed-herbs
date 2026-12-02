@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="script.js" defer></script>
+        <title>Edible Campus</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    </head>
+    
+<body>
+<header>
+    <div class="logo">Edible Campus <img src="images/logo.png" alt="A simplified, monochrome, cartoon plant with a few leaves."></div>
+    <nav>
+        <a href="volunteer">
+            <div class="nav-button">
+                Volunteer
+            </div>
+        </a>
+        <a href="index">
+            <div class="nav-button">
+                Home
+            </div>
+        </a>
+    </nav>
+</header>
+<div class="content">
+    <h1>The Herb Garden</h1>
+    <p>The herb garden maintains its selection of plants year-round. As always, we ask that you harvest only 2/3 of the total plant, and leave the rest to continue growing.</p>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/rosemary.jpg" alt="A photograph of rosemary, with a hand having freshly plucked it.">
+        </div>
+        <div class="card-info">
+Salvia rosmarinus (syn. Rosmarinus officinalis, see taxonomy), commonly known as rosemary, is a shrub with fragrant, evergreen, needle-like leaves and purple or sometimes white, pink, or blue flowers.        </div>
+    </div>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/oregano.jpg" alt="A photo of fluffy oregano stalks growing from the ground.">
+        </div>
+        <div class="card-info">
+Oregano (US: /ɔːˈrɛɡənoʊ, ə-/,[3] UK: /ˌɒrɪˈɡɑːnoʊ/;[4] Origanum vulgare), sometimes called wild marjoram, is a species of flowering plant in the mint family, Lamiaceae. It is native to Europe, Asia and North Africa.[2] It is naturalised elsewhere in the temperate Northern Hemisphere, particularly the United States and Mexico.        </div>
+    </div>
+        <div class="card">
+        <div class="card-image">
+            <img src="images/basil.jpg" alt="A photo of leafy basil growing from the ground.">
+        </div>
+        <div class="card-info">
+Basil[a] (Ocimum basilicum), also called great basil, is a culinary herb of the family Lamiaceae (mints). It is a tender plant and is used in cuisines worldwide. In Western cuisine, the generic term "basil" refers to the variety also known as Genovese basil or sweet basil.         </div>
+    </div>
+</div>
+<footer>
+    "Food should be free. Eat it straight out of the ground. Be ungovernable." -Lin Manuel Miranda (2019)
+</footer>
+</body>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="script.js" defer></script>
+        <title>Edible Campus</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    </head>
+    
+<body>
+<header>
+    <div class="logo">Edible Campus <img src="images/logo.png" alt="A simplified, monochrome, cartoon plant with a few leaves."></div>
+    <nav>
+        <a href="volunteer">
+            <div class="nav-button">
+                Volunteer
+            </div>
+        </a>
+        <a href="index">
+            <div class="nav-button">
+                Home
+            </div>
+        </a>
+    </nav>
+</header>
+<div class="content">
+    <h1>The Veggie Garden</h1>
+    <p>The vegetable garden is rotated seasonally. This winter, it features leafy greens and root vegetables. As always, we ask that you harvest only 2/3 of the total plant, and leave the rest to continue growing.</p>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/carrots.jpg" alt="A photograph of carrots pulled from the gorund.">
+        </div>
+        <div class="card-info">
+            The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae. Carrots are typically orange in colour due to their beta-carotene content, which makes them a rich source of vitamin A. Heirloom variants may be white, yellow, red, purple, or black. They are biennial plants.
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/celery.jpg" alt="A photo of celery stalks growing from the ground.">
+        </div>
+        <div class="card-info">
+            Celery (Apium graveolens Dulce Group or Apium graveolens var. dulce)[1] is a cultivated plant belonging to the species Apium graveolens in the family Apiaceae that has been used as a vegetable since ancient times.
+        </div>
+    </div>
+        <div class="card">
+        <div class="card-image">
+            <img src="images/lettuce.jpg" alt="A photo of lettuce growing from the ground.">
+        </div>
+        <div class="card-info">
+            Lettuce (Lactuca sativa) is an annual plant of the family Asteraceae mostly grown as a leaf vegetable. The leaves are most often used raw in green salads, although lettuce is also seen in other kinds of food, such as sandwiches, wraps and soups; it can also be grilled.        
+        </div>
+    </div>
+</div>
+<footer>
+    "Food should be free. Eat it straight out of the ground. Be ungovernable." -Lin Manuel Miranda (2019)
+</footer>
+</body>

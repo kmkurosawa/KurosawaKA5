@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="script.js" defer></script>
+        <title>Edible Campus</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    </head>
+    
+<body>
+<header>
+    <div class="logo">Edible Campus <img src="images/logo.png" alt="A simplified, monochrome, cartoon plant with a few leaves."></div>
+    <nav>
+        <a href="volunteer">
+            <div class="nav-button">
+                Volunteer
+            </div>
+        </a>
+        <a href="index">
+            <div class="nav-button">
+                Home
+            </div>
+        </a>
+    </nav>
+</header>
+<div class="content">
+    <div class="form-all">
+    <div class="form-image">
+        <img src="images/volunteer.jpg" alt="A photograph of multiple people gardening in raised beds. The weather is good.">
+    </div>
+    <div class="form-info">
+    <h1>Volunteer with Us!</h1>
+    <p>Fill out this form to join our email list and be notified of volunteer opportunities.</p>
+    </div>
+        <form>
+            <fieldset><label for="name">Full Name:</label>
+                <input type="text" name="name" required></fieldset>
+            <fieldset><label for="email">Email:</label>
+                <input type="email" name="email" required></fieldset>
+            <fieldset><label for="year">School Year:</label>
+                <select name="year">
+                    <option value="First Year">First Year</option>
+                    <option value="Sophomore">Sophomore</option>
+                    <option value="Junior">Junior</option>
+                    <option value="Senior">Senior</option>
+                    <option value="Non-Traditional">Non-Traditional</option>
+                </select>
+            </fieldset>
+        <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+</body>

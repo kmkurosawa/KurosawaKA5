@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="script.js" defer></script>
+        <title>Edible Campus</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    </head>
+    
+<body>
+<header>
+    <div class="logo">Edible Campus <img src="images/logo.png" alt="A simplified, monochrome, cartoon plant with a few leaves."></div>
+    <nav>
+        <a href="volunteer">
+            <div class="nav-button">
+                Volunteer
+            </div>
+        </a>
+        <a href="index">
+            <div class="nav-button">
+                Home
+            </div>
+        </a>
+    </nav>
+</header>
+<div class="content">
+    <h1>The Fruit Garden</h1>
+    <p>The fruit garden is rotated seasonally. Currently, our persimmon tree is fruiting. As always, we ask that you harvest only 2/3 of the total plant, and leave the rest to continue growing.</p>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/persimmon.jpg" alt="A photograph of persimmons sitting ripely in a tree.">
+        </div>
+        <div class="card-info">
+Like the tomato, the persimmon is not a berry in the general culinary sense, but is one in the botanical sense due to its morphology as a single fleshy fruit derived from the ovary of a single flower.        </div>
+    </div>
+    <div class="card">
+        <div class="card-image">
+            <img src="images/strawberry.jpeg" alt="A photo of strawberries growing from the ground.">
+        </div>
+        <div class="card-info">
+The garden strawberry (or simply strawberry; Fragaria × ananassa)[1] is a widely grown hybrid plant cultivated worldwide for its fruit. The genus Fragaria, the strawberries, is in the rose family, Rosaceae. The fruit is appreciated for its aroma, bright red colour, juicy texture, and sweetness.        </div>
+    </div>
+        <div class="card">
+        <div class="card-image">
+            <img src="images/blueberry.jpg" alt="A photo of blueberries hanging from leafy stems.">
+        </div>
+        <div class="card-info">
+Blueberries are a widely distributed and widespread group of perennial flowering plants with blue or purple berries. They are classified in the section Cyanococcus within the genus Vaccinium.[1]        </div>
+    </div>
+</div>
+<footer>
+    "Food should be free. Eat it straight out of the ground. Be ungovernable." -Lin Manuel Miranda (2019)
+</footer>
+</body>
